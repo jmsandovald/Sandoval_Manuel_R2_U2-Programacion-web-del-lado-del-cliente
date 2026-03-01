@@ -1,0 +1,33 @@
+
+#contenedor-principal {
+    width: 85%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #b3bbc3;
+    border: 1px solid #32e349;
+    box-sizing: border-box;
+}
+
+.borde {
+    border-radius: 50px;
+}
+
+.resaltado {
+    color: #2973c8;
+    font-weight: bold;
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+}
+
+.imagen {
+    width: 100%;
+    padding-left: 15%;
+    max-width: 600px; 
+    height: auto;
+    display: block; 
+    margin: 50px auto 20px auto;
+    border-radius: 6px;
+}
